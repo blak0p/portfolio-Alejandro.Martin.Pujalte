@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T01:00:57.178Z",
+  "generatedAt": "2026-12-05T01:00:51.464Z",
   "totalMerged": 1,
   "projects": [
     {
@@ -8,16 +8,16 @@
       "owner": "Gentleman-Programming",
       "name": "engram",
       "url": "https://github.com/Gentleman-Programming/engram",
-      "stars": 8402,
+      "stars": 8412,
       "active": true,
       "addedAt": "2026-08-25T09:10:18.467Z",
-      "lastSyncedAt": "2026-12-04T01:00:57.178Z",
+      "lastSyncedAt": "2026-12-05T01:00:51.464Z",
       "prs": [
         {
           "number": 586,
           "title": "fix(store): escape interior double-quotes in sanitizeFTS to prevent FTS5 crash",
           "url": "https://github.com/Gentleman-Programming/engram/pull/586",
-          "mergedAt": "2026-12-04T01:00:57.178Z"
+          "mergedAt": "2026-12-05T01:00:51.464Z"
         }
       ]
     }
