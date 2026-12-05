@@ -36,7 +36,7 @@
       "video": ""
     },
     "isPrivate": false,
-    "pushedAt": "2026-11-27T19:23:58Z",
+    "pushedAt": "2026-12-04T19:23:27Z",
     "order": 0,
     "problem": "Los agentes de IA gastan contexto y tokens en tareas de Git repetitivas.",
     "solution": "Un LLM local redacta commits, ramas y releases, con confirmación antes de aplicar."
@@ -80,7 +80,7 @@
       "video": ""
     },
     "isPrivate": false,
-    "pushedAt": "2026-11-29T21:43:11Z",
+    "pushedAt": "2026-12-04T06:06:46Z",
     "order": 1,
     "problem": "Sin soporte en Linux ni documentación del protocolo.",
     "solution": "Ingeniería inversa del protocolo HID desde la app de Windows y una app nativa con Wails."
