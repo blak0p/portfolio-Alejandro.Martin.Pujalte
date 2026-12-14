@@ -64,7 +64,7 @@
     "readmeContent": "",
     "specs": {
       "status": "IN_PROGRESS",
-      "stars": "18",
+      "stars": "19",
       "language": "Go",
       "license": "MIT",
       "description": "Configurador de escritorio para un ratón gaming que solo tenía software de Windows.",
@@ -80,7 +80,7 @@
       "video": ""
     },
     "isPrivate": false,
-    "pushedAt": "2026-12-06T21:42:26Z",
+    "pushedAt": "2026-12-13T21:42:22Z",
     "order": 1,
     "problem": "Sin soporte en Linux ni documentación del protocolo.",
     "solution": "Ingeniería inversa del protocolo HID desde la app de Windows y una app nativa con Wails."
