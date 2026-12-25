@@ -36,7 +36,7 @@
       "video": ""
     },
     "isPrivate": false,
-    "pushedAt": "2026-12-04T19:23:27Z",
+    "pushedAt": "2026-12-24T07:36:43Z",
     "order": 0,
     "problem": "Los agentes de IA gastan contexto y tokens en tareas de Git repetitivas.",
     "solution": "Un LLM local redacta commits, ramas y releases, con confirmación antes de aplicar."
