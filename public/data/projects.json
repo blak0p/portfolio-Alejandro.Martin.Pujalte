@@ -80,7 +80,7 @@
       "video": ""
     },
     "isPrivate": false,
-    "pushedAt": "2026-12-22T20:46:36Z",
+    "pushedAt": "2026-12-27T21:42:33Z",
     "order": 1,
     "problem": "Sin soporte en Linux ni documentación del protocolo.",
     "solution": "Ingeniería inversa del protocolo HID desde la app de Windows y una app nativa con Wails."
